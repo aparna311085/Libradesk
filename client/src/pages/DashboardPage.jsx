@@ -12,6 +12,7 @@ import {
   Users,
 } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
+import { API_BASE_URL } from '../api'
 
 const metrics = [
   { label: 'Total Books', key: 'totalBooks', icon: BookOpen },
@@ -22,7 +23,7 @@ const metrics = [
 ]
 
 const requestDashboardStats = async () => {
-  const response = await axios.get('http://localhost:5000/api/dashboard')
+  const response = await axios.get(`${API_BASE_URL}/dashboard`)
   return response.data
 }
 

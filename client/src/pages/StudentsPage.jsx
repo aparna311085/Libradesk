@@ -14,8 +14,9 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import StudentFormModal from '../components/StudentFormModal.jsx'
+import { API_BASE_URL } from '../api'
 
-const STUDENTS_API_URL = 'http://localhost:5000/api/students'
+const STUDENTS_API_URL = `${API_BASE_URL}/students`
 
 const requestStudents = async () => {
   const response = await axios.get(STUDENTS_API_URL)

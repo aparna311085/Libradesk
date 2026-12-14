@@ -11,8 +11,9 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useState } from 'react'
 import IssueBookFormModal from '../components/IssueBookFormModal.jsx'
+import { API_BASE_URL } from '../api'
 
-const ISSUES_API_URL = 'http://localhost:5000/api/issued-books'
+const ISSUES_API_URL = `${API_BASE_URL}/issued-books`
 
 const requestIssuedBooks = async () => {
   const response = await axios.get(ISSUES_API_URL)
